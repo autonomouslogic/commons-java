@@ -1,5 +1,9 @@
 Commons Java Changelog
 
+## <small>1.11.5 (2026-12-07)</small>
+
+* fix(deps): update all non-major dependencies (#118) ([c110705](https://github.com/autonomouslogic/commons-java/commit/c110705)), closes [#118](https://github.com/autonomouslogic/commons-java/issues/118)
+
 ## <small>1.11.4 (2026-11-15)</small>
 
 * chore: AGENTS.md ([211f8e9](https://github.com/autonomouslogic/commons-java/commit/211f8e9))
